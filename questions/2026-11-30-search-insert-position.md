@@ -6,7 +6,7 @@ Topics: Array / Binary Search
 
 [Open on LeetCode](https://leetcode.com/problems/search-insert-position/)
 
-Status: **Assigned**
+Status: **Missed**
 
 ## Problem Statement
 

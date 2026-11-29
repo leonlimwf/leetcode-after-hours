@@ -4,6 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 35 | [Search Insert Position](questions/2026-11-30-search-insert-position.md) | Easy | Array, Binary Search | Assigned |
 | 2026-11-29 | 387 | [First Unique Character in a String](questions/2026-11-29-first-unique-character-in-a-string.md) | Easy | Hash Table, String, Counting | Assigned |
 | 2026-11-28 | 234 | [Palindrome Linked List](questions/2026-11-28-palindrome-linked-list.md) | Easy | Linked List, Two Pointers, Stack, Recursion | Missed |
 | 2026-11-27 | 202 | [Happy Number](questions/2026-11-27-happy-number.md) | Easy | Math, Hash Table, Two Pointers | Missed |

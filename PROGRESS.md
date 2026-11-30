@@ -91,3 +91,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Palindrome Linked List](questions/2026-11-28-palindrome-linked-list.md) — Missed
 - [First Unique Character in a String](questions/2026-11-29-first-unique-character-in-a-string.md) — Assigned
 - [Search Insert Position](questions/2026-11-30-search-insert-position.md) — Missed
+- [Remove Element](questions/2026-12-01-remove-element.md) — Assigned

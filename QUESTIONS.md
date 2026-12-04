@@ -4,6 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 | 67 | [Add Binary](questions/2026-12-05-add-binary.md) | Easy | Math, String, Bit Manipulation, Simulation | Assigned |
 | 2026-12-01 | 27 | [Remove Element](questions/2026-12-01-remove-element.md) | Easy | Array, Two Pointers | Assigned |
 | 2026-11-30 | 35 | [Search Insert Position](questions/2026-11-30-search-insert-position.md) | Easy | Array, Binary Search | Missed |
 | 2026-11-29 | 387 | [First Unique Character in a String](questions/2026-11-29-first-unique-character-in-a-string.md) | Easy | Hash Table, String, Counting | Assigned |

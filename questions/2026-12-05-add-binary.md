@@ -6,7 +6,7 @@ Topics: Math / String / Bit Manipulation / Simulation
 
 [Open on LeetCode](https://leetcode.com/problems/add-binary/)
 
-Status: **Assigned**
+Status: **Missed**
 
 ## Problem Statement
 

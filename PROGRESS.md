@@ -93,3 +93,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Search Insert Position](questions/2026-11-30-search-insert-position.md) — Missed
 - [Remove Element](questions/2026-12-01-remove-element.md) — Assigned
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
+- [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) — Assigned

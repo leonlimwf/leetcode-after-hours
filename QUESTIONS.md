@@ -4,6 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | 1480 | [Running Sum of 1d Array](questions/2026-12-07-running-sum-of-1d-array.md) | Easy | Array, Prefix Sum | Assigned |
 | 2026-12-06 | 1464 | [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) | Easy | Array, Sorting, Heap (Priority Queue) | Missed |
 | 2026-12-05 | 67 | [Add Binary](questions/2026-12-05-add-binary.md) | Easy | Math, String, Bit Manipulation, Simulation | Missed |
 | 2026-12-01 | 27 | [Remove Element](questions/2026-12-01-remove-element.md) | Easy | Array, Two Pointers | Assigned |

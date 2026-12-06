@@ -6,7 +6,7 @@ Topics: Array / Prefix Sum
 
 [Open on LeetCode](https://leetcode.com/problems/running-sum-of-1d-array/)
 
-Status: **Assigned**
+Status: **Missed**
 
 ## Problem Statement
 

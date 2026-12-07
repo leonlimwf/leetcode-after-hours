@@ -6,7 +6,7 @@ Topics: Math / Bit Manipulation
 
 [Open on LeetCode](https://leetcode.com/problems/xor-operation-in-an-array/)
 
-Status: **Assigned**
+Status: **Missed**
 
 ## Problem Statement
 

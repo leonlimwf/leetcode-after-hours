@@ -95,4 +95,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
 - [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) — Missed
 - [Running Sum of 1d Array](questions/2026-12-07-running-sum-of-1d-array.md) — Missed
-- [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Assigned
+- [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Missed

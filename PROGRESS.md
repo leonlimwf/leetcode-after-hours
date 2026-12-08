@@ -1,11 +1,16 @@
 # Confirmed Completions
 
-**45 confirmed Accepted** · 19 Easy · 26 Medium · 0 Hard
+**50 confirmed Accepted** · 24 Easy · 26 Medium · 0 Hard
 
-This includes 44 daily assignment completions and 1 additional accepted problem(s). Profile-only acceptance still awaits learner confirmation. Archived code is copied from the private journal; no private LeetCode submission source is fetched.
+This includes 49 daily assignment completions and 1 additional accepted problem(s). Profile-only acceptance still awaits learner confirmation. Archived code is copied from the private journal; no private LeetCode submission source is fetched.
 
 | Accepted | # | Problem | Difficulty | Code / analysis |
 | --- | --- | --- | --- | --- |
+| 2026-12-08 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Not published yet |
+| 2026-12-08 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Not published yet |
+| 2026-12-09 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | Easy | Not published yet |
+| 2026-11-26 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Not published yet |
+| 2026-11-26 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Not published yet |
 | Not recorded | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Journal snapshot](solutions/0392-is-subsequence/README.md) |
 | 2026-11-05 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | [Journal snapshot](solutions/0169-majority-element/README.md) |
 | 2026-11-04 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [Journal snapshot](solutions/0268-missing-number/README.md) |
@@ -68,19 +73,14 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Max Area of Island](questions/2026-11-01-max-area-of-island.md) — Assigned
 - [Flood Fill](questions/2026-11-02-flood-fill.md) — Missed
 - [House Robber II](questions/2026-11-06-house-robber-ii.md) — Missed
-- [Move Zeroes](questions/2026-11-08-move-zeroes.md) — Profile Accepted · pending confirmation
 - [Merge Sorted Array](questions/2026-11-09-merge-sorted-array.md) — Assigned
 - [Two Sum II - Input Array Is Sorted](questions/2026-11-10-two-sum-ii-input-array-is-sorted.md) — Missed
 - [Best Time to Buy and Sell Stock II](questions/2026-11-11-best-time-to-buy-and-sell-stock-ii.md) — Missed
 - [Coin Change](questions/2026-11-12-coin-change.md) — Assigned
 - [Word Break](questions/2026-11-13-word-break.md) — Assigned
-- [Reverse String](questions/2026-11-14-reverse-string.md) — Profile Accepted · pending confirmation
 - [Path Sum](questions/2026-11-15-path-sum.md) — Assigned
 - [Remove Duplicates from Sorted Array](questions/2026-11-16-remove-duplicates-from-sorted-array.md) — Assigned
 - [Remove Nth Node From End of List](questions/2026-11-17-remove-nth-node-from-end-of-list.md) — Assigned
-- [Flipping an Image](questions/2026-11-18-flipping-an-image.md) — Assigned
-- [Squares of a Sorted Array](questions/2026-11-19-squares-of-a-sorted-array.md) — Assigned
-- [Single Number](questions/2026-11-20-single-number.md) — Assigned
 - [Isomorphic Strings](questions/2026-11-21-isomorphic-strings.md) — Assigned
 - [Ransom Note](questions/2026-11-22-ransom-note.md) — Assigned
 - [Roman to Integer](questions/2026-11-23-roman-to-integer.md) — Assigned
@@ -96,3 +96,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) — Missed
 - [Running Sum of 1d Array](questions/2026-12-07-running-sum-of-1d-array.md) — Missed
 - [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Missed
+- [Matrix Diagonal Sum](questions/2026-12-09-matrix-diagonal-sum.md) — Assigned

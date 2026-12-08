@@ -6,7 +6,7 @@ Topics: Array / Two Pointers / Bit Manipulation / Matrix / Simulation
 
 [Open on LeetCode](https://leetcode.com/problems/flipping-an-image/)
 
-Status: **Assigned**
+Status: **Accepted**
 
 ## Problem Statement
 

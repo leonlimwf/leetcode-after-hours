@@ -6,7 +6,7 @@ Topics: Array / Bit Manipulation
 
 [Open on LeetCode](https://leetcode.com/problems/single-number/)
 
-Status: **Assigned**
+Status: **Accepted**
 
 ## Problem Statement
 

@@ -6,7 +6,7 @@ Topics: Two Pointers / String
 
 [Open on LeetCode](https://leetcode.com/problems/reverse-string/)
 
-Status: **Profile Accepted · pending confirmation**
+Status: **Accepted**
 
 ## Problem Statement
 

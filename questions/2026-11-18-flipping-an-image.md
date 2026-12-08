@@ -37,3 +37,5 @@ n == image.length == image[i].length • 1 <= n <= 20 • image[i][j] is 0 or 1
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0832-flipping-an-image/README.md)

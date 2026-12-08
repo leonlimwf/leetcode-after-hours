@@ -4,7 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-09 | 1572 | [Matrix Diagonal Sum](questions/2026-12-09-matrix-diagonal-sum.md) | Easy | Array, Matrix | Assigned |
+| 2026-12-09 | 1572 | [Matrix Diagonal Sum](questions/2026-12-09-matrix-diagonal-sum.md) | Easy | Array, Matrix | Missed |
 | 2026-12-08 | 1486 | [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) | Easy | Math, Bit Manipulation | Missed |
 | 2026-12-07 | 1480 | [Running Sum of 1d Array](questions/2026-12-07-running-sum-of-1d-array.md) | Easy | Array, Prefix Sum | Missed |
 | 2026-12-06 | 1464 | [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) | Easy | Array, Sorting, Heap (Priority Queue) | Missed |

@@ -6,7 +6,7 @@ Topics: Array / Matrix
 
 [Open on LeetCode](https://leetcode.com/problems/matrix-diagonal-sum/)
 
-Status: **Assigned**
+Status: **Missed**
 
 ## Problem Statement
 

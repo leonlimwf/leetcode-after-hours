@@ -6,11 +6,11 @@ This includes 49 daily assignment completions and 1 additional accepted problem(
 
 | Accepted | # | Problem | Difficulty | Code / analysis |
 | --- | --- | --- | --- | --- |
-| 2026-12-08 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Not published yet |
-| 2026-12-08 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Not published yet |
-| 2026-12-09 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | Easy | Not published yet |
-| 2026-11-26 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Not published yet |
-| 2026-11-26 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Not published yet |
+| 2026-12-08 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [Journal snapshot](solutions/0136-single-number/README.md) |
+| 2026-12-08 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | [Journal snapshot](solutions/0977-squares-of-a-sorted-array/README.md) |
+| 2026-12-09 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | Easy | [Journal snapshot](solutions/0832-flipping-an-image/README.md) |
+| 2026-11-26 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | [Journal snapshot](solutions/0344-reverse-string/README.md) |
+| 2026-11-26 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | [Journal snapshot](solutions/0283-move-zeroes/README.md) |
 | Not recorded | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Journal snapshot](solutions/0392-is-subsequence/README.md) |
 | 2026-11-05 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | [Journal snapshot](solutions/0169-majority-element/README.md) |
 | 2026-11-04 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [Journal snapshot](solutions/0268-missing-number/README.md) |
@@ -96,4 +96,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) — Missed
 - [Running Sum of 1d Array](questions/2026-12-07-running-sum-of-1d-array.md) — Missed
 - [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Missed
-- [Matrix Diagonal Sum](questions/2026-12-09-matrix-diagonal-sum.md) — Assigned
+- [Matrix Diagonal Sum](questions/2026-12-09-matrix-diagonal-sum.md) — Missed

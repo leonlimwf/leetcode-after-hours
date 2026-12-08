@@ -37,3 +37,5 @@ Output  An array containing each nums[i] squared, sorted in non-decreasing order
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0977-squares-of-a-sorted-array/README.md)

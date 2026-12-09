@@ -1207,12 +1207,14 @@
         "Breadth-First Search",
         "Binary Tree"
       ],
-      "status": "assigned",
-      "profile_accepted": false,
+      "status": "accepted",
+      "accepted_on": "2026-12-09",
+      "profile_accepted": true,
       "problem_link": "https://leetcode.com/problems/path-sum/",
       "question_path": "questions/2026-11-15-path-sum.md",
-      "code_available": false,
-      "complexity_available": false
+      "complexity_available": true,
+      "solution_path": "solutions/0112-path-sum/README.md",
+      "code_available": true
     },
     {
       "date": "2026-11-16",
@@ -1382,12 +1384,14 @@
         "Binary Search",
         "Newton's Method"
       ],
-      "status": "missed",
-      "profile_accepted": false,
+      "status": "accepted",
+      "accepted_on": "2026-12-09",
+      "profile_accepted": true,
       "problem_link": "https://leetcode.com/problems/sqrtx/",
       "question_path": "questions/2026-11-24-sqrtx.md",
-      "code_available": false,
-      "complexity_available": false
+      "complexity_available": true,
+      "solution_path": "solutions/0069-sqrtx/README.md",
+      "code_available": true
     },
     {
       "date": "2026-11-25",
@@ -1569,12 +1573,14 @@
         "Array",
         "Prefix Sum"
       ],
-      "status": "missed",
-      "profile_accepted": false,
+      "status": "accepted",
+      "accepted_on": "2026-12-09",
+      "profile_accepted": true,
       "problem_link": "https://leetcode.com/problems/running-sum-of-1d-array/",
       "question_path": "questions/2026-12-07-running-sum-of-1d-array.md",
-      "code_available": false,
-      "complexity_available": false
+      "complexity_available": true,
+      "solution_path": "solutions/1480-running-sum-of-1d-array/README.md",
+      "code_available": true
     },
     {
       "date": "2026-12-08",
@@ -1605,12 +1611,14 @@
         "Array",
         "Matrix"
       ],
-      "status": "missed",
-      "profile_accepted": false,
+      "status": "accepted",
+      "accepted_on": "2026-12-09",
+      "profile_accepted": true,
       "problem_link": "https://leetcode.com/problems/matrix-diagonal-sum/",
       "question_path": "questions/2026-12-09-matrix-diagonal-sum.md",
-      "code_available": false,
-      "complexity_available": false
+      "complexity_available": true,
+      "solution_path": "solutions/1572-matrix-diagonal-sum/README.md",
+      "code_available": true
     }
   ],
   "additional_completions": [

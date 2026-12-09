@@ -4,9 +4,9 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-09 | 1572 | [Matrix Diagonal Sum](questions/2026-12-09-matrix-diagonal-sum.md) | Easy | Array, Matrix | Missed |
+| 2026-12-09 | 1572 | [Matrix Diagonal Sum](questions/2026-12-09-matrix-diagonal-sum.md) | Easy | Array, Matrix | Accepted |
 | 2026-12-08 | 1486 | [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) | Easy | Math, Bit Manipulation | Missed |
-| 2026-12-07 | 1480 | [Running Sum of 1d Array](questions/2026-12-07-running-sum-of-1d-array.md) | Easy | Array, Prefix Sum | Missed |
+| 2026-12-07 | 1480 | [Running Sum of 1d Array](questions/2026-12-07-running-sum-of-1d-array.md) | Easy | Array, Prefix Sum | Accepted |
 | 2026-12-06 | 1464 | [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) | Easy | Array, Sorting, Heap (Priority Queue) | Missed |
 | 2026-12-05 | 67 | [Add Binary](questions/2026-12-05-add-binary.md) | Easy | Math, String, Bit Manipulation, Simulation | Missed |
 | 2026-12-01 | 27 | [Remove Element](questions/2026-12-01-remove-element.md) | Easy | Array, Two Pointers | Assigned |
@@ -16,7 +16,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 | 2026-11-27 | 202 | [Happy Number](questions/2026-11-27-happy-number.md) | Easy | Math, Hash Table, Two Pointers | Missed |
 | 2026-11-26 | 994 | [Rotting Oranges](questions/2026-11-26-rotting-oranges.md) | Medium | Array, Breadth-First Search, Matrix | Assigned |
 | 2026-11-25 | 9 | [Palindrome Number](questions/2026-11-25-palindrome-number.md) | Easy | Math | Missed |
-| 2026-11-24 | 69 | [Sqrt(x)](questions/2026-11-24-sqrtx.md) | Easy | Math, Binary Search, Newton's Method | Missed |
+| 2026-11-24 | 69 | [Sqrt(x)](questions/2026-11-24-sqrtx.md) | Easy | Math, Binary Search, Newton's Method | Accepted |
 | 2026-11-23 | 13 | [Roman to Integer](questions/2026-11-23-roman-to-integer.md) | Easy | Hash Table, Math, String | Assigned |
 | 2026-11-22 | 383 | [Ransom Note](questions/2026-11-22-ransom-note.md) | Easy | Hash Table, String, Counting | Assigned |
 | 2026-11-21 | 205 | [Isomorphic Strings](questions/2026-11-21-isomorphic-strings.md) | Easy | Hash Table, String | Assigned |
@@ -25,7 +25,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 | 2026-11-18 | 832 | [Flipping an Image](questions/2026-11-18-flipping-an-image.md) | Easy | Array, Two Pointers, Bit Manipulation, Matrix, Simulation | Accepted |
 | 2026-11-17 | 19 | [Remove Nth Node From End of List](questions/2026-11-17-remove-nth-node-from-end-of-list.md) | Medium | Linked List, Two Pointers | Assigned |
 | 2026-11-16 | 26 | [Remove Duplicates from Sorted Array](questions/2026-11-16-remove-duplicates-from-sorted-array.md) | Easy | Array, Two Pointers | Assigned |
-| 2026-11-15 | 112 | [Path Sum](questions/2026-11-15-path-sum.md) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Assigned |
+| 2026-11-15 | 112 | [Path Sum](questions/2026-11-15-path-sum.md) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Accepted |
 | 2026-11-14 | 344 | [Reverse String](questions/2026-11-14-reverse-string.md) | Easy | Two Pointers, String | Accepted |
 | 2026-11-13 | 139 | [Word Break](questions/2026-11-13-word-break.md) | Medium | Array, Hash Table, String, Dynamic Programming, Trie, Memoization | Assigned |
 | 2026-11-12 | 322 | [Coin Change](questions/2026-11-12-coin-change.md) | Medium | Array, Dynamic Programming, Breadth-First Search | Assigned |

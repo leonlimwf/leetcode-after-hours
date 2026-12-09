@@ -6,7 +6,7 @@ Topics: Array / Prefix Sum
 
 [Open on LeetCode](https://leetcode.com/problems/running-sum-of-1d-array/)
 
-Status: **Missed**
+Status: **Accepted**
 
 ## Problem Statement
 
@@ -38,3 +38,5 @@ Output  The running sum of nums, where runningSum[i] is the sum of nums[0] throu
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/1480-running-sum-of-1d-array/README.md)

@@ -6,7 +6,7 @@ Topics: Array / Matrix
 
 [Open on LeetCode](https://leetcode.com/problems/matrix-diagonal-sum/)
 
-Status: **Missed**
+Status: **Accepted**
 
 ## Problem Statement
 
@@ -37,3 +37,5 @@ Output  The sum of all elements on both diagonals, with the center counted once.
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/1572-matrix-diagonal-sum/README.md)

@@ -6,7 +6,7 @@ Topics: Array / Sorting / Heap (Priority Queue)
 
 [Open on LeetCode](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/)
 
-Status: **Missed**
+Status: **Accepted**
 
 ## Problem Statement
 

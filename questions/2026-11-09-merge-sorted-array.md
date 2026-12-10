@@ -6,7 +6,7 @@ Topics: Array / Two Pointers / Sorting
 
 [Open on LeetCode](https://leetcode.com/problems/merge-sorted-array/)
 
-Status: **Assigned**
+Status: **Accepted**
 
 ## Problem Statement
 

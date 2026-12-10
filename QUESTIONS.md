@@ -4,11 +4,12 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 | 389 | [Find the Difference](questions/2026-12-11-find-the-difference.md) | Easy | Hash Table, String, Bit Manipulation, Sorting | Assigned |
 | 2026-12-10 | 724 | [Find Pivot Index](questions/2026-12-10-find-pivot-index.md) | Easy | Array, Prefix Sum | Missed |
 | 2026-12-09 | 1572 | [Matrix Diagonal Sum](questions/2026-12-09-matrix-diagonal-sum.md) | Easy | Array, Matrix | Accepted |
 | 2026-12-08 | 1486 | [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) | Easy | Math, Bit Manipulation | Missed |
 | 2026-12-07 | 1480 | [Running Sum of 1d Array](questions/2026-12-07-running-sum-of-1d-array.md) | Easy | Array, Prefix Sum | Accepted |
-| 2026-12-06 | 1464 | [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) | Easy | Array, Sorting, Heap (Priority Queue) | Missed |
+| 2026-12-06 | 1464 | [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) | Easy | Array, Sorting, Heap (Priority Queue) | Accepted |
 | 2026-12-05 | 67 | [Add Binary](questions/2026-12-05-add-binary.md) | Easy | Math, String, Bit Manipulation, Simulation | Missed |
 | 2026-12-01 | 27 | [Remove Element](questions/2026-12-01-remove-element.md) | Easy | Array, Two Pointers | Assigned |
 | 2026-11-30 | 35 | [Search Insert Position](questions/2026-11-30-search-insert-position.md) | Easy | Array, Binary Search | Missed |
@@ -25,14 +26,14 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 | 2026-11-19 | 977 | [Squares of a Sorted Array](questions/2026-11-19-squares-of-a-sorted-array.md) | Easy | Array, Two Pointers, Sorting | Accepted |
 | 2026-11-18 | 832 | [Flipping an Image](questions/2026-11-18-flipping-an-image.md) | Easy | Array, Two Pointers, Bit Manipulation, Matrix, Simulation | Accepted |
 | 2026-11-17 | 19 | [Remove Nth Node From End of List](questions/2026-11-17-remove-nth-node-from-end-of-list.md) | Medium | Linked List, Two Pointers | Assigned |
-| 2026-11-16 | 26 | [Remove Duplicates from Sorted Array](questions/2026-11-16-remove-duplicates-from-sorted-array.md) | Easy | Array, Two Pointers | Assigned |
+| 2026-11-16 | 26 | [Remove Duplicates from Sorted Array](questions/2026-11-16-remove-duplicates-from-sorted-array.md) | Easy | Array, Two Pointers | Accepted |
 | 2026-11-15 | 112 | [Path Sum](questions/2026-11-15-path-sum.md) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Accepted |
 | 2026-11-14 | 344 | [Reverse String](questions/2026-11-14-reverse-string.md) | Easy | Two Pointers, String | Accepted |
 | 2026-11-13 | 139 | [Word Break](questions/2026-11-13-word-break.md) | Medium | Array, Hash Table, String, Dynamic Programming, Trie, Memoization | Assigned |
 | 2026-11-12 | 322 | [Coin Change](questions/2026-11-12-coin-change.md) | Medium | Array, Dynamic Programming, Breadth-First Search | Assigned |
 | 2026-11-11 | 122 | [Best Time to Buy and Sell Stock II](questions/2026-11-11-best-time-to-buy-and-sell-stock-ii.md) | Medium | Array, Dynamic Programming, Greedy | Missed |
 | 2026-11-10 | 167 | [Two Sum II - Input Array Is Sorted](questions/2026-11-10-two-sum-ii-input-array-is-sorted.md) | Medium | Array, Two Pointers, Binary Search | Missed |
-| 2026-11-09 | 88 | [Merge Sorted Array](questions/2026-11-09-merge-sorted-array.md) | Easy | Array, Two Pointers, Sorting | Assigned |
+| 2026-11-09 | 88 | [Merge Sorted Array](questions/2026-11-09-merge-sorted-array.md) | Easy | Array, Two Pointers, Sorting | Accepted |
 | 2026-11-08 | 283 | [Move Zeroes](questions/2026-11-08-move-zeroes.md) | Easy | Array, Two Pointers | Accepted |
 | 2026-11-07 | 392 | [Is Subsequence](questions/2026-11-07-is-subsequence.md) | Easy | Two Pointers, String, Dynamic Programming | Accepted |
 | 2026-11-06 | 213 | [House Robber II](questions/2026-11-06-house-robber-ii.md) | Medium | Array, Dynamic Programming | Missed |

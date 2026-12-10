@@ -1,19 +1,22 @@
 # Confirmed Completions
 
-**54 confirmed Accepted** · 28 Easy · 26 Medium · 0 Hard
+**57 confirmed Accepted** · 31 Easy · 26 Medium · 0 Hard
 
-This includes 53 daily assignment completions and 1 additional accepted problem(s). Profile-only acceptance still awaits learner confirmation. Archived code is copied from the private journal; no private LeetCode submission source is fetched.
+This includes 56 daily assignment completions and 1 additional accepted problem(s). Profile-only acceptance still awaits learner confirmation. Archived code is copied from the private journal; no private LeetCode submission source is fetched.
 
 | Accepted | # | Problem | Difficulty | Code / analysis |
 | --- | --- | --- | --- | --- |
 | 2026-12-09 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | [Journal snapshot](solutions/1572-matrix-diagonal-sum/README.md) |
 | 2026-12-09 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [Journal snapshot](solutions/1480-running-sum-of-1d-array/README.md) |
+| 2026-12-10 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | Not published yet |
 | 2026-12-09 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | [Journal snapshot](solutions/0069-sqrtx/README.md) |
 | 2026-12-08 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [Journal snapshot](solutions/0136-single-number/README.md) |
 | 2026-12-08 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | [Journal snapshot](solutions/0977-squares-of-a-sorted-array/README.md) |
 | 2026-12-09 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | Easy | [Journal snapshot](solutions/0832-flipping-an-image/README.md) |
+| 2026-12-10 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Not published yet |
 | 2026-12-09 | 112 | [Path Sum](https://leetcode.com/problems/path-sum/) | Easy | [Journal snapshot](solutions/0112-path-sum/README.md) |
 | 2026-11-26 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | [Journal snapshot](solutions/0344-reverse-string/README.md) |
+| 2026-12-10 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Not published yet |
 | 2026-11-26 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | [Journal snapshot](solutions/0283-move-zeroes/README.md) |
 | Not recorded | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Journal snapshot](solutions/0392-is-subsequence/README.md) |
 | 2026-11-05 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | [Journal snapshot](solutions/0169-majority-element/README.md) |
@@ -77,12 +80,10 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Max Area of Island](questions/2026-11-01-max-area-of-island.md) — Assigned
 - [Flood Fill](questions/2026-11-02-flood-fill.md) — Missed
 - [House Robber II](questions/2026-11-06-house-robber-ii.md) — Missed
-- [Merge Sorted Array](questions/2026-11-09-merge-sorted-array.md) — Assigned
 - [Two Sum II - Input Array Is Sorted](questions/2026-11-10-two-sum-ii-input-array-is-sorted.md) — Missed
 - [Best Time to Buy and Sell Stock II](questions/2026-11-11-best-time-to-buy-and-sell-stock-ii.md) — Missed
 - [Coin Change](questions/2026-11-12-coin-change.md) — Assigned
 - [Word Break](questions/2026-11-13-word-break.md) — Assigned
-- [Remove Duplicates from Sorted Array](questions/2026-11-16-remove-duplicates-from-sorted-array.md) — Assigned
 - [Remove Nth Node From End of List](questions/2026-11-17-remove-nth-node-from-end-of-list.md) — Assigned
 - [Isomorphic Strings](questions/2026-11-21-isomorphic-strings.md) — Assigned
 - [Ransom Note](questions/2026-11-22-ransom-note.md) — Assigned
@@ -95,6 +96,6 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Search Insert Position](questions/2026-11-30-search-insert-position.md) — Missed
 - [Remove Element](questions/2026-12-01-remove-element.md) — Assigned
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
-- [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) — Missed
 - [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Missed
 - [Find Pivot Index](questions/2026-12-10-find-pivot-index.md) — Missed
+- [Find the Difference](questions/2026-12-11-find-the-difference.md) — Assigned

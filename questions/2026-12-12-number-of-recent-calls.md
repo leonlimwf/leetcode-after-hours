@@ -6,7 +6,7 @@ Topics: Design / Queue / Data Stream
 
 [Open on LeetCode](https://leetcode.com/problems/number-of-recent-calls/)
 
-Status: **Assigned**
+Status: **Missed**
 
 ## Problem Statement
 

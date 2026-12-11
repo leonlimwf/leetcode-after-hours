@@ -38,3 +38,5 @@ Output  The maximum product from any two distinct array values after subtracting
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/1464-maximum-product-of-two-elements-in-an-array/README.md)

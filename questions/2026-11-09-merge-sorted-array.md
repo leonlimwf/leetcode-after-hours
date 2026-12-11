@@ -38,3 +38,5 @@ nums1.length == m + n • nums2.length == n • 0 <= m, n <= 200 • 1 <= m + n 
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0088-merge-sorted-array/README.md)

@@ -37,3 +37,5 @@ Output  Return the number of distinct values, with those values in sorted order 
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0026-remove-duplicates-from-sorted-array/README.md)

@@ -4,6 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | 933 | [Number of Recent Calls](questions/2026-12-12-number-of-recent-calls.md) | Easy | Design, Queue, Data Stream | Assigned |
 | 2026-12-11 | 389 | [Find the Difference](questions/2026-12-11-find-the-difference.md) | Easy | Hash Table, String, Bit Manipulation, Sorting | Missed |
 | 2026-12-10 | 724 | [Find Pivot Index](questions/2026-12-10-find-pivot-index.md) | Easy | Array, Prefix Sum | Missed |
 | 2026-12-09 | 1572 | [Matrix Diagonal Sum](questions/2026-12-09-matrix-diagonal-sum.md) | Easy | Array, Matrix | Accepted |

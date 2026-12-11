@@ -99,3 +99,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Missed
 - [Find Pivot Index](questions/2026-12-10-find-pivot-index.md) — Missed
 - [Find the Difference](questions/2026-12-11-find-the-difference.md) — Missed
+- [Number of Recent Calls](questions/2026-12-12-number-of-recent-calls.md) — Assigned

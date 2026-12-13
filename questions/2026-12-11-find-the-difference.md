@@ -6,7 +6,7 @@ Topics: Hash Table / String / Bit Manipulation / Sorting
 
 [Open on LeetCode](https://leetcode.com/problems/find-the-difference/)
 
-Status: **Missed**
+Status: **Profile Accepted · pending confirmation**
 
 ## Problem Statement
 

@@ -97,6 +97,7 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Remove Element](questions/2026-12-01-remove-element.md) — Assigned
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
 - [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Missed
-- [Find Pivot Index](questions/2026-12-10-find-pivot-index.md) — Missed
-- [Find the Difference](questions/2026-12-11-find-the-difference.md) — Missed
+- [Find Pivot Index](questions/2026-12-10-find-pivot-index.md) — Profile Accepted · pending confirmation
+- [Find the Difference](questions/2026-12-11-find-the-difference.md) — Profile Accepted · pending confirmation
 - [Number of Recent Calls](questions/2026-12-12-number-of-recent-calls.md) — Missed
+- [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) — Assigned

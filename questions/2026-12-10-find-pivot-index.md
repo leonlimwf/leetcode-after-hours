@@ -6,7 +6,7 @@ Topics: Array / Prefix Sum
 
 [Open on LeetCode](https://leetcode.com/problems/find-pivot-index/)
 
-Status: **Missed**
+Status: **Profile Accepted · pending confirmation**
 
 ## Problem Statement
 

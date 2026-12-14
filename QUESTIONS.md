@@ -4,7 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-15 | 232 | [Implement Queue using Stacks](questions/2026-12-15-implement-queue-using-stacks.md) | Easy | Stack, Design, Queue | Assigned |
+| 2026-12-15 | 232 | [Implement Queue using Stacks](questions/2026-12-15-implement-queue-using-stacks.md) | Easy | Stack, Design, Queue | Missed |
 | 2026-12-14 | 1768 | [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) | Easy | Two Pointers, String | In Progress |
 | 2026-12-12 | 933 | [Number of Recent Calls](questions/2026-12-12-number-of-recent-calls.md) | Easy | Design, Queue, Data Stream | Profile Accepted · pending confirmation |
 | 2026-12-11 | 389 | [Find the Difference](questions/2026-12-11-find-the-difference.md) | Easy | Hash Table, String, Bit Manipulation, Sorting | Profile Accepted · pending confirmation |

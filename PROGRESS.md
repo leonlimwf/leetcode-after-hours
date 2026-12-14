@@ -94,10 +94,10 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Palindrome Linked List](questions/2026-11-28-palindrome-linked-list.md) — Missed
 - [First Unique Character in a String](questions/2026-11-29-first-unique-character-in-a-string.md) — Assigned
 - [Search Insert Position](questions/2026-11-30-search-insert-position.md) — Missed
-- [Remove Element](questions/2026-12-01-remove-element.md) — Assigned
+- [Remove Element](questions/2026-12-01-remove-element.md) — Profile Accepted · pending confirmation
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
-- [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Missed
+- [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Profile Accepted · pending confirmation
 - [Find Pivot Index](questions/2026-12-10-find-pivot-index.md) — Profile Accepted · pending confirmation
 - [Find the Difference](questions/2026-12-11-find-the-difference.md) — Profile Accepted · pending confirmation
-- [Number of Recent Calls](questions/2026-12-12-number-of-recent-calls.md) — Missed
-- [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) — Assigned
+- [Number of Recent Calls](questions/2026-12-12-number-of-recent-calls.md) — Profile Accepted · pending confirmation
+- [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) — In Progress

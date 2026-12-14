@@ -6,7 +6,7 @@ Topics: Array / Two Pointers
 
 [Open on LeetCode](https://leetcode.com/problems/remove-element/)
 
-Status: **Assigned**
+Status: **Profile Accepted · pending confirmation**
 
 ## Problem Statement
 

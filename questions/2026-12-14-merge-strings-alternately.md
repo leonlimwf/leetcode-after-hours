@@ -6,7 +6,7 @@ Topics: Two Pointers / String
 
 [Open on LeetCode](https://leetcode.com/problems/merge-strings-alternately/)
 
-Status: **Assigned**
+Status: **In Progress**
 
 ## Problem Statement
 

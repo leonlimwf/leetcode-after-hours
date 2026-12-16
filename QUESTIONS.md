@@ -4,6 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | 2540 | [Minimum Common Value](questions/2026-12-17-minimum-common-value.md) | Easy | Array, Hash Table, Two Pointers, Binary Search | Assigned |
 | 2026-12-15 | 232 | [Implement Queue using Stacks](questions/2026-12-15-implement-queue-using-stacks.md) | Easy | Stack, Design, Queue | Missed |
 | 2026-12-14 | 1768 | [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) | Easy | Two Pointers, String | In Progress |
 | 2026-12-12 | 933 | [Number of Recent Calls](questions/2026-12-12-number-of-recent-calls.md) | Easy | Design, Queue, Data Stream | Accepted |

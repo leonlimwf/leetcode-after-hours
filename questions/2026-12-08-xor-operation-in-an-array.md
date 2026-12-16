@@ -6,7 +6,7 @@ Topics: Math / Bit Manipulation
 
 [Open on LeetCode](https://leetcode.com/problems/xor-operation-in-an-array/)
 
-Status: **Profile Accepted · pending confirmation**
+Status: **Accepted**
 
 ## Problem Statement
 
@@ -37,3 +37,5 @@ Output  The bitwise XOR of every value in the defined array nums.
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/1486-xor-operation-in-an-array/README.md)

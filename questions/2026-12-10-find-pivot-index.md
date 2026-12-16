@@ -6,7 +6,7 @@ Topics: Array / Prefix Sum
 
 [Open on LeetCode](https://leetcode.com/problems/find-pivot-index/)
 
-Status: **Profile Accepted · pending confirmation**
+Status: **Accepted**
 
 ## Problem Statement
 
@@ -37,3 +37,5 @@ Output  The leftmost pivot index, or -1 if none exists.
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0724-find-pivot-index/README.md)

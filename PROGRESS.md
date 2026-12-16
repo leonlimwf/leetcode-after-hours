@@ -1,14 +1,19 @@
 # Confirmed Completions
 
-**57 confirmed Accepted** · 31 Easy · 26 Medium · 0 Hard
+**62 confirmed Accepted** · 36 Easy · 26 Medium · 0 Hard
 
-This includes 56 daily assignment completions and 1 additional accepted problem(s). Profile-only acceptance still awaits learner confirmation. Archived code is copied from the private journal; no private LeetCode submission source is fetched.
+This includes 61 daily assignment completions and 1 additional accepted problem(s). Profile-only acceptance still awaits learner confirmation. Archived code is copied from the private journal; no private LeetCode submission source is fetched.
 
 | Accepted | # | Problem | Difficulty | Code / analysis |
 | --- | --- | --- | --- | --- |
+| Not recorded | 933 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | [Journal snapshot](solutions/0933-number-of-recent-calls/README.md) |
+| Not recorded | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | [Journal snapshot](solutions/0389-find-the-difference/README.md) |
+| 2026-12-09 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Journal snapshot](solutions/0724-find-pivot-index/README.md) |
 | 2026-12-09 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | [Journal snapshot](solutions/1572-matrix-diagonal-sum/README.md) |
+| 2026-12-09 | 1486 | [XOR Operation in an Array](https://leetcode.com/problems/xor-operation-in-an-array/) | Easy | [Journal snapshot](solutions/1486-xor-operation-in-an-array/README.md) |
 | 2026-12-09 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [Journal snapshot](solutions/1480-running-sum-of-1d-array/README.md) |
 | 2026-12-10 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | [Journal snapshot](solutions/1464-maximum-product-of-two-elements-in-an-array/README.md) |
+| Not recorded | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | [Journal snapshot](solutions/0027-remove-element/README.md) |
 | 2026-12-09 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | [Journal snapshot](solutions/0069-sqrtx/README.md) |
 | 2026-12-08 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [Journal snapshot](solutions/0136-single-number/README.md) |
 | 2026-12-08 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | [Journal snapshot](solutions/0977-squares-of-a-sorted-array/README.md) |
@@ -94,11 +99,6 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Palindrome Linked List](questions/2026-11-28-palindrome-linked-list.md) — Missed
 - [First Unique Character in a String](questions/2026-11-29-first-unique-character-in-a-string.md) — Assigned
 - [Search Insert Position](questions/2026-11-30-search-insert-position.md) — Missed
-- [Remove Element](questions/2026-12-01-remove-element.md) — Profile Accepted · pending confirmation
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
-- [XOR Operation in an Array](questions/2026-12-08-xor-operation-in-an-array.md) — Profile Accepted · pending confirmation
-- [Find Pivot Index](questions/2026-12-10-find-pivot-index.md) — Profile Accepted · pending confirmation
-- [Find the Difference](questions/2026-12-11-find-the-difference.md) — Profile Accepted · pending confirmation
-- [Number of Recent Calls](questions/2026-12-12-number-of-recent-calls.md) — Profile Accepted · pending confirmation
 - [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) — In Progress
 - [Implement Queue using Stacks](questions/2026-12-15-implement-queue-using-stacks.md) — Missed

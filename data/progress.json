@@ -1520,12 +1520,13 @@
         "Array",
         "Two Pointers"
       ],
-      "status": "in_progress",
+      "status": "accepted",
       "profile_accepted": true,
       "problem_link": "https://leetcode.com/problems/remove-element/",
       "question_path": "questions/2026-12-01-remove-element.md",
-      "code_available": false,
-      "complexity_available": false
+      "complexity_available": true,
+      "solution_path": "solutions/0027-remove-element/README.md",
+      "code_available": true
     },
     {
       "date": "2026-12-05",
@@ -1599,12 +1600,14 @@
         "Math",
         "Bit Manipulation"
       ],
-      "status": "in_progress",
+      "status": "accepted",
+      "accepted_on": "2026-12-09",
       "profile_accepted": true,
       "problem_link": "https://leetcode.com/problems/xor-operation-in-an-array/",
       "question_path": "questions/2026-12-08-xor-operation-in-an-array.md",
-      "code_available": false,
-      "complexity_available": false
+      "complexity_available": true,
+      "solution_path": "solutions/1486-xor-operation-in-an-array/README.md",
+      "code_available": true
     },
     {
       "date": "2026-12-09",
@@ -1637,12 +1640,14 @@
         "Array",
         "Prefix Sum"
       ],
-      "status": "in_progress",
+      "status": "accepted",
+      "accepted_on": "2026-12-09",
       "profile_accepted": true,
       "problem_link": "https://leetcode.com/problems/find-pivot-index/",
       "question_path": "questions/2026-12-10-find-pivot-index.md",
-      "code_available": false,
-      "complexity_available": false
+      "complexity_available": true,
+      "solution_path": "solutions/0724-find-pivot-index/README.md",
+      "code_available": true
     },
     {
       "date": "2026-12-11",
@@ -1657,12 +1662,13 @@
         "Bit Manipulation",
         "Sorting"
       ],
-      "status": "in_progress",
+      "status": "accepted",
       "profile_accepted": true,
       "problem_link": "https://leetcode.com/problems/find-the-difference/",
       "question_path": "questions/2026-12-11-find-the-difference.md",
-      "code_available": false,
-      "complexity_available": false
+      "complexity_available": true,
+      "solution_path": "solutions/0389-find-the-difference/README.md",
+      "code_available": true
     },
     {
       "date": "2026-12-12",
@@ -1676,12 +1682,13 @@
         "Queue",
         "Data Stream"
       ],
-      "status": "in_progress",
+      "status": "accepted",
       "profile_accepted": true,
       "problem_link": "https://leetcode.com/problems/number-of-recent-calls/",
       "question_path": "questions/2026-12-12-number-of-recent-calls.md",
-      "code_available": false,
-      "complexity_available": false
+      "complexity_available": true,
+      "solution_path": "solutions/0933-number-of-recent-calls/README.md",
+      "code_available": true
     },
     {
       "date": "2026-12-14",

@@ -6,7 +6,7 @@ Topics: Hash Table / String / Bit Manipulation / Sorting
 
 [Open on LeetCode](https://leetcode.com/problems/find-the-difference/)
 
-Status: **Profile Accepted · pending confirmation**
+Status: **Accepted**
 
 ## Problem Statement
 
@@ -37,3 +37,5 @@ Output  The character added to t.
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0389-find-the-difference/README.md)

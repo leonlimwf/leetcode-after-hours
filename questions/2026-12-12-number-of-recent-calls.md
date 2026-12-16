@@ -6,7 +6,7 @@ Topics: Design / Queue / Data Stream
 
 [Open on LeetCode](https://leetcode.com/problems/number-of-recent-calls/)
 
-Status: **Profile Accepted · pending confirmation**
+Status: **Accepted**
 
 ## Problem Statement
 
@@ -37,3 +37,5 @@ Output  For each ping(t), the number of requests in [t - 3000, t].
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0933-number-of-recent-calls/README.md)

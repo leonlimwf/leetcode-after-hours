@@ -6,7 +6,7 @@ Topics: Array / Two Pointers
 
 [Open on LeetCode](https://leetcode.com/problems/remove-element/)
 
-Status: **Profile Accepted · pending confirmation**
+Status: **Accepted**
 
 ## Problem Statement
 
@@ -37,3 +37,5 @@ Output  Return k, the number of values not equal to val, and put those values in
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0027-remove-element/README.md)

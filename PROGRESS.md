@@ -100,6 +100,7 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [First Unique Character in a String](questions/2026-11-29-first-unique-character-in-a-string.md) — Assigned
 - [Search Insert Position](questions/2026-11-30-search-insert-position.md) — Missed
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
-- [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) — In Progress
+- [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) — Profile Accepted · pending confirmation
 - [Implement Queue using Stacks](questions/2026-12-15-implement-queue-using-stacks.md) — Missed
 - [Minimum Common Value](questions/2026-12-17-minimum-common-value.md) — Assigned
+- [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) — Assigned

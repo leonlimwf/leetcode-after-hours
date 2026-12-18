@@ -6,7 +6,7 @@ Topics: Two Pointers / String / Stack / Simulation
 
 [Open on LeetCode](https://leetcode.com/problems/backspace-string-compare/)
 
-Status: **Assigned**
+Status: **Missed**
 
 ## Problem Statement
 

@@ -6,7 +6,7 @@ Topics: Stack / Tree / Depth-First Search / Binary Tree
 
 [Open on LeetCode](https://leetcode.com/problems/binary-tree-inorder-traversal/)
 
-Status: **Assigned**
+Status: **Missed**
 
 ## Problem Statement
 

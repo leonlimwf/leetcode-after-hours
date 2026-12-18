@@ -103,4 +103,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) — Profile Accepted · pending confirmation
 - [Implement Queue using Stacks](questions/2026-12-15-implement-queue-using-stacks.md) — Missed
 - [Minimum Common Value](questions/2026-12-17-minimum-common-value.md) — Assigned
-- [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) — Assigned
+- [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) — Missed

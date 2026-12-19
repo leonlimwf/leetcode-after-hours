@@ -105,3 +105,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Minimum Common Value](questions/2026-12-17-minimum-common-value.md) — Assigned
 - [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) — Missed
 - [Backspace String Compare](questions/2026-12-19-backspace-string-compare.md) — Missed
+- [Reverse Bits](questions/2026-12-20-reverse-bits.md) — Assigned

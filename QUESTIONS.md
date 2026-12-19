@@ -4,7 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-20 | 190 | [Reverse Bits](questions/2026-12-20-reverse-bits.md) | Easy | Divide and Conquer, Bit Manipulation | Assigned |
+| 2026-12-20 | 190 | [Reverse Bits](questions/2026-12-20-reverse-bits.md) | Easy | Divide and Conquer, Bit Manipulation | Missed |
 | 2026-12-19 | 844 | [Backspace String Compare](questions/2026-12-19-backspace-string-compare.md) | Easy | Two Pointers, String, Stack, Simulation | Missed |
 | 2026-12-18 | 94 | [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Missed |
 | 2026-12-17 | 2540 | [Minimum Common Value](questions/2026-12-17-minimum-common-value.md) | Easy | Array, Hash Table, Two Pointers, Binary Search | Assigned |

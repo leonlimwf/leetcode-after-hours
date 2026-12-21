@@ -37,3 +37,5 @@ Output  Return the node values in inorder: left subtree, current node, right sub
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0094-binary-tree-inorder-traversal/README.md)

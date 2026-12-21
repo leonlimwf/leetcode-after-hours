@@ -37,3 +37,5 @@ Output  Return their alternating merge, followed by any remaining characters.
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/1768-merge-strings-alternately/README.md)

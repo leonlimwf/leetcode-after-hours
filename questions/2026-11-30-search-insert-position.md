@@ -38,3 +38,5 @@ Output  The index of target, or the position where target should be inserted.
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0035-search-insert-position/README.md)

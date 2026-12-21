@@ -36,3 +36,5 @@ Output  Return the front value for peek and pop, and whether the queue is empty 
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0232-implement-queue-using-stacks/README.md)

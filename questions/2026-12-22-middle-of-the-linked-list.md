@@ -6,7 +6,7 @@ Topics: Linked List / Two Pointers
 
 [Open on LeetCode](https://leetcode.com/problems/middle-of-the-linked-list/)
 
-Status: **Assigned**
+Status: **Missed**
 
 ## Problem Statement
 

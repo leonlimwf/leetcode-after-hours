@@ -4,7 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-22 | 876 | [Middle of the Linked List](questions/2026-12-22-middle-of-the-linked-list.md) | Easy | Linked List, Two Pointers | Assigned |
+| 2026-12-22 | 876 | [Middle of the Linked List](questions/2026-12-22-middle-of-the-linked-list.md) | Easy | Linked List, Two Pointers | Missed |
 | 2026-12-20 | 190 | [Reverse Bits](questions/2026-12-20-reverse-bits.md) | Easy | Divide and Conquer, Bit Manipulation | Accepted |
 | 2026-12-19 | 844 | [Backspace String Compare](questions/2026-12-19-backspace-string-compare.md) | Easy | Two Pointers, String, Stack, Simulation | Accepted |
 | 2026-12-18 | 94 | [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Accepted |

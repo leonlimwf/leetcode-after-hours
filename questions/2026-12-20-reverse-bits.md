@@ -37,3 +37,5 @@ Output  Return the integer obtained by reversing all 32 bits of n.
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0190-reverse-bits/README.md)

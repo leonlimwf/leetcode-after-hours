@@ -38,3 +38,5 @@ Output  Return true if both strings are equal after applying backspaces; otherwi
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0844-backspace-string-compare/README.md)

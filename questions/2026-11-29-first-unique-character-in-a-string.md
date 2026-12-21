@@ -38,3 +38,5 @@ Output  The index of the first non-repeating character, or -1 if none exists.
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0387-first-unique-character-in-a-string/README.md)

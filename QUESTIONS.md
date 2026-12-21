@@ -4,12 +4,13 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-20 | 190 | [Reverse Bits](questions/2026-12-20-reverse-bits.md) | Easy | Divide and Conquer, Bit Manipulation | Missed |
-| 2026-12-19 | 844 | [Backspace String Compare](questions/2026-12-19-backspace-string-compare.md) | Easy | Two Pointers, String, Stack, Simulation | Missed |
-| 2026-12-18 | 94 | [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Missed |
-| 2026-12-17 | 2540 | [Minimum Common Value](questions/2026-12-17-minimum-common-value.md) | Easy | Array, Hash Table, Two Pointers, Binary Search | Assigned |
-| 2026-12-15 | 232 | [Implement Queue using Stacks](questions/2026-12-15-implement-queue-using-stacks.md) | Easy | Stack, Design, Queue | Missed |
-| 2026-12-14 | 1768 | [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) | Easy | Two Pointers, String | Profile Accepted · pending confirmation |
+| 2026-12-22 | 876 | [Middle of the Linked List](questions/2026-12-22-middle-of-the-linked-list.md) | Easy | Linked List, Two Pointers | Assigned |
+| 2026-12-20 | 190 | [Reverse Bits](questions/2026-12-20-reverse-bits.md) | Easy | Divide and Conquer, Bit Manipulation | Accepted |
+| 2026-12-19 | 844 | [Backspace String Compare](questions/2026-12-19-backspace-string-compare.md) | Easy | Two Pointers, String, Stack, Simulation | Accepted |
+| 2026-12-18 | 94 | [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Accepted |
+| 2026-12-17 | 2540 | [Minimum Common Value](questions/2026-12-17-minimum-common-value.md) | Easy | Array, Hash Table, Two Pointers, Binary Search | Accepted |
+| 2026-12-15 | 232 | [Implement Queue using Stacks](questions/2026-12-15-implement-queue-using-stacks.md) | Easy | Stack, Design, Queue | Accepted |
+| 2026-12-14 | 1768 | [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) | Easy | Two Pointers, String | Accepted |
 | 2026-12-12 | 933 | [Number of Recent Calls](questions/2026-12-12-number-of-recent-calls.md) | Easy | Design, Queue, Data Stream | Accepted |
 | 2026-12-11 | 389 | [Find the Difference](questions/2026-12-11-find-the-difference.md) | Easy | Hash Table, String, Bit Manipulation, Sorting | Accepted |
 | 2026-12-10 | 724 | [Find Pivot Index](questions/2026-12-10-find-pivot-index.md) | Easy | Array, Prefix Sum | Accepted |
@@ -19,10 +20,10 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 | 2026-12-06 | 1464 | [Maximum Product of Two Elements in an Array](questions/2026-12-06-maximum-product-of-two-elements-in-an-array.md) | Easy | Array, Sorting, Heap (Priority Queue) | Accepted |
 | 2026-12-05 | 67 | [Add Binary](questions/2026-12-05-add-binary.md) | Easy | Math, String, Bit Manipulation, Simulation | Missed |
 | 2026-12-01 | 27 | [Remove Element](questions/2026-12-01-remove-element.md) | Easy | Array, Two Pointers | Accepted |
-| 2026-11-30 | 35 | [Search Insert Position](questions/2026-11-30-search-insert-position.md) | Easy | Array, Binary Search | Missed |
-| 2026-11-29 | 387 | [First Unique Character in a String](questions/2026-11-29-first-unique-character-in-a-string.md) | Easy | Hash Table, String, Counting | Assigned |
-| 2026-11-28 | 234 | [Palindrome Linked List](questions/2026-11-28-palindrome-linked-list.md) | Easy | Linked List, Two Pointers, Stack, Recursion | Missed |
-| 2026-11-27 | 202 | [Happy Number](questions/2026-11-27-happy-number.md) | Easy | Math, Hash Table, Two Pointers | Missed |
+| 2026-11-30 | 35 | [Search Insert Position](questions/2026-11-30-search-insert-position.md) | Easy | Array, Binary Search | Accepted |
+| 2026-11-29 | 387 | [First Unique Character in a String](questions/2026-11-29-first-unique-character-in-a-string.md) | Easy | Hash Table, String, Counting | Accepted |
+| 2026-11-28 | 234 | [Palindrome Linked List](questions/2026-11-28-palindrome-linked-list.md) | Easy | Linked List, Two Pointers, Stack, Recursion | Accepted |
+| 2026-11-27 | 202 | [Happy Number](questions/2026-11-27-happy-number.md) | Easy | Math, Hash Table, Two Pointers | Accepted |
 | 2026-11-26 | 994 | [Rotting Oranges](questions/2026-11-26-rotting-oranges.md) | Medium | Array, Breadth-First Search, Matrix | Assigned |
 | 2026-11-25 | 9 | [Palindrome Number](questions/2026-11-25-palindrome-number.md) | Easy | Math | Missed |
 | 2026-11-24 | 69 | [Sqrt(x)](questions/2026-11-24-sqrtx.md) | Easy | Math, Binary Search, Newton's Method | Accepted |

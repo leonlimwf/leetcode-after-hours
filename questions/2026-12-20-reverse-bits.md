@@ -6,7 +6,7 @@ Topics: Divide and Conquer / Bit Manipulation
 
 [Open on LeetCode](https://leetcode.com/problems/reverse-bits/)
 
-Status: **Missed**
+Status: **Accepted**
 
 ## Problem Statement
 

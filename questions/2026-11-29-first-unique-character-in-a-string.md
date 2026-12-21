@@ -6,7 +6,7 @@ Topics: Hash Table / String / Counting
 
 [Open on LeetCode](https://leetcode.com/problems/first-unique-character-in-a-string/)
 
-Status: **Assigned**
+Status: **Accepted**
 
 ## Problem Statement
 

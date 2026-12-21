@@ -1,11 +1,17 @@
 # Confirmed Completions
 
-**62 confirmed Accepted** · 36 Easy · 26 Medium · 0 Hard
+**72 confirmed Accepted** · 46 Easy · 26 Medium · 0 Hard
 
-This includes 61 daily assignment completions and 1 additional accepted problem(s). Profile-only acceptance still awaits learner confirmation. Archived code is copied from the private journal; no private LeetCode submission source is fetched.
+This includes 71 daily assignment completions and 1 additional accepted problem(s). Profile-only acceptance still awaits learner confirmation. Archived code is copied from the private journal; no private LeetCode submission source is fetched.
 
 | Accepted | # | Problem | Difficulty | Code / analysis |
 | --- | --- | --- | --- | --- |
+| Not recorded | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy | Not published yet |
+| Not recorded | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Not published yet |
+| Not recorded | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Not published yet |
+| Not recorded | 2540 | [Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) | Easy | Not published yet |
+| Not recorded | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Not published yet |
+| Not recorded | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | Not published yet |
 | Not recorded | 933 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | [Journal snapshot](solutions/0933-number-of-recent-calls/README.md) |
 | Not recorded | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | [Journal snapshot](solutions/0389-find-the-difference/README.md) |
 | 2026-12-09 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Journal snapshot](solutions/0724-find-pivot-index/README.md) |
@@ -14,6 +20,10 @@ This includes 61 daily assignment completions and 1 additional accepted problem(
 | 2026-12-09 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [Journal snapshot](solutions/1480-running-sum-of-1d-array/README.md) |
 | 2026-12-10 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | [Journal snapshot](solutions/1464-maximum-product-of-two-elements-in-an-array/README.md) |
 | Not recorded | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | [Journal snapshot](solutions/0027-remove-element/README.md) |
+| Not recorded | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Not published yet |
+| Not recorded | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Not published yet |
+| Not recorded | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Not published yet |
+| Not recorded | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Not published yet |
 | 2026-12-09 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | [Journal snapshot](solutions/0069-sqrtx/README.md) |
 | 2026-12-08 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [Journal snapshot](solutions/0136-single-number/README.md) |
 | 2026-12-08 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | [Journal snapshot](solutions/0977-squares-of-a-sorted-array/README.md) |
@@ -95,14 +105,5 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Roman to Integer](questions/2026-11-23-roman-to-integer.md) — Assigned
 - [Palindrome Number](questions/2026-11-25-palindrome-number.md) — Missed
 - [Rotting Oranges](questions/2026-11-26-rotting-oranges.md) — Assigned
-- [Happy Number](questions/2026-11-27-happy-number.md) — Missed
-- [Palindrome Linked List](questions/2026-11-28-palindrome-linked-list.md) — Missed
-- [First Unique Character in a String](questions/2026-11-29-first-unique-character-in-a-string.md) — Assigned
-- [Search Insert Position](questions/2026-11-30-search-insert-position.md) — Missed
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
-- [Merge Strings Alternately](questions/2026-12-14-merge-strings-alternately.md) — Profile Accepted · pending confirmation
-- [Implement Queue using Stacks](questions/2026-12-15-implement-queue-using-stacks.md) — Missed
-- [Minimum Common Value](questions/2026-12-17-minimum-common-value.md) — Assigned
-- [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) — Missed
-- [Backspace String Compare](questions/2026-12-19-backspace-string-compare.md) — Missed
-- [Reverse Bits](questions/2026-12-20-reverse-bits.md) — Missed
+- [Middle of the Linked List](questions/2026-12-22-middle-of-the-linked-list.md) — Assigned

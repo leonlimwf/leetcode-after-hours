@@ -6,7 +6,7 @@ Topics: Array / Hash Table / Two Pointers / Binary Search
 
 [Open on LeetCode](https://leetcode.com/problems/minimum-common-value/)
 
-Status: **Assigned**
+Status: **Accepted**
 
 ## Problem Statement
 

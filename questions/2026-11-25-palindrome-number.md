@@ -38,3 +38,5 @@ Output  True if x is a palindrome; otherwise, false.
 What approach would you try first, and why?
 
 Try it before reading a solution. Write your approach and code in your private journal.
+
+[Archived solution and complexity](../solutions/0009-palindrome-number/README.md)

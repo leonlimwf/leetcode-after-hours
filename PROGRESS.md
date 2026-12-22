@@ -6,7 +6,7 @@ This includes 73 daily assignment completions and 1 additional accepted problem(
 
 | Accepted | # | Problem | Difficulty | Code / analysis |
 | --- | --- | --- | --- | --- |
-| 2026-12-22 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Not published yet |
+| 2026-12-22 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | [Journal snapshot](solutions/0876-middle-of-the-linked-list/README.md) |
 | Not recorded | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy | [Journal snapshot](solutions/0190-reverse-bits/README.md) |
 | Not recorded | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | [Journal snapshot](solutions/0844-backspace-string-compare/README.md) |
 | Not recorded | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | [Journal snapshot](solutions/0094-binary-tree-inorder-traversal/README.md) |
@@ -25,7 +25,7 @@ This includes 73 daily assignment completions and 1 additional accepted problem(
 | Not recorded | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | [Journal snapshot](solutions/0387-first-unique-character-in-a-string/README.md) |
 | Not recorded | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | [Journal snapshot](solutions/0234-palindrome-linked-list/README.md) |
 | Not recorded | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | [Journal snapshot](solutions/0202-happy-number/README.md) |
-| 2026-12-22 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Not published yet |
+| 2026-12-22 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [Journal snapshot](solutions/0009-palindrome-number/README.md) |
 | 2026-12-09 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | [Journal snapshot](solutions/0069-sqrtx/README.md) |
 | 2026-12-08 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [Journal snapshot](solutions/0136-single-number/README.md) |
 | 2026-12-08 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | [Journal snapshot](solutions/0977-squares-of-a-sorted-array/README.md) |
@@ -107,4 +107,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Roman to Integer](questions/2026-11-23-roman-to-integer.md) — Assigned
 - [Rotting Oranges](questions/2026-11-26-rotting-oranges.md) — Assigned
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
-- [Number of Steps to Reduce a Number to Zero](questions/2026-12-23-number-of-steps-to-reduce-a-number-to-zero.md) — Assigned
+- [Number of Steps to Reduce a Number to Zero](questions/2026-12-23-number-of-steps-to-reduce-a-number-to-zero.md) — Missed

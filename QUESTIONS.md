@@ -4,7 +4,8 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-22 | 876 | [Middle of the Linked List](questions/2026-12-22-middle-of-the-linked-list.md) | Easy | Linked List, Two Pointers | Missed |
+| 2026-12-23 | 1342 | [Number of Steps to Reduce a Number to Zero](questions/2026-12-23-number-of-steps-to-reduce-a-number-to-zero.md) | Easy | Math, Bit Manipulation | Assigned |
+| 2026-12-22 | 876 | [Middle of the Linked List](questions/2026-12-22-middle-of-the-linked-list.md) | Easy | Linked List, Two Pointers | Accepted |
 | 2026-12-20 | 190 | [Reverse Bits](questions/2026-12-20-reverse-bits.md) | Easy | Divide and Conquer, Bit Manipulation | Accepted |
 | 2026-12-19 | 844 | [Backspace String Compare](questions/2026-12-19-backspace-string-compare.md) | Easy | Two Pointers, String, Stack, Simulation | Accepted |
 | 2026-12-18 | 94 | [Binary Tree Inorder Traversal](questions/2026-12-18-binary-tree-inorder-traversal.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Accepted |
@@ -25,7 +26,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 | 2026-11-28 | 234 | [Palindrome Linked List](questions/2026-11-28-palindrome-linked-list.md) | Easy | Linked List, Two Pointers, Stack, Recursion | Accepted |
 | 2026-11-27 | 202 | [Happy Number](questions/2026-11-27-happy-number.md) | Easy | Math, Hash Table, Two Pointers | Accepted |
 | 2026-11-26 | 994 | [Rotting Oranges](questions/2026-11-26-rotting-oranges.md) | Medium | Array, Breadth-First Search, Matrix | Assigned |
-| 2026-11-25 | 9 | [Palindrome Number](questions/2026-11-25-palindrome-number.md) | Easy | Math | Missed |
+| 2026-11-25 | 9 | [Palindrome Number](questions/2026-11-25-palindrome-number.md) | Easy | Math | Accepted |
 | 2026-11-24 | 69 | [Sqrt(x)](questions/2026-11-24-sqrtx.md) | Easy | Math, Binary Search, Newton's Method | Accepted |
 | 2026-11-23 | 13 | [Roman to Integer](questions/2026-11-23-roman-to-integer.md) | Easy | Hash Table, Math, String | Assigned |
 | 2026-11-22 | 383 | [Ransom Note](questions/2026-11-22-ransom-note.md) | Easy | Hash Table, String, Counting | Assigned |

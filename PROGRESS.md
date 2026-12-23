@@ -108,3 +108,4 @@ These are user-confirmed completions outside the daily assignment pages. No code
 - [Rotting Oranges](questions/2026-11-26-rotting-oranges.md) — Assigned
 - [Add Binary](questions/2026-12-05-add-binary.md) — Missed
 - [Number of Steps to Reduce a Number to Zero](questions/2026-12-23-number-of-steps-to-reduce-a-number-to-zero.md) — Missed
+- [Check If N and Its Double Exist](questions/2026-12-24-check-if-n-and-its-double-exist.md) — Assigned

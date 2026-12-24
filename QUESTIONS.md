@@ -4,6 +4,7 @@ Fresh assignments selected by ChatGPT. All dates use Asia/Singapore.
 
 | Assigned | # | Problem | Difficulty | Topics | Status |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | 100 | [Same Tree](questions/2026-12-25-same-tree.md) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Assigned |
 | 2026-12-24 | 1346 | [Check If N and Its Double Exist](questions/2026-12-24-check-if-n-and-its-double-exist.md) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | Assigned |
 | 2026-12-23 | 1342 | [Number of Steps to Reduce a Number to Zero](questions/2026-12-23-number-of-steps-to-reduce-a-number-to-zero.md) | Easy | Math, Bit Manipulation | Missed |
 | 2026-12-22 | 876 | [Middle of the Linked List](questions/2026-12-22-middle-of-the-linked-list.md) | Easy | Linked List, Two Pointers | Accepted |
